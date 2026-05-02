@@ -1,0 +1,23 @@
+let today = document.getElementById('btn');
+
+let yesterDay =document.getElementById('container')
+
+today.addEventListener('click',function(){
+    
+    if(yesterDay.children.length === 0){
+        
+        let crad = document.createElement('div')
+        
+        crad.className ='card'
+        
+        crad.innerHTML = 'Neymar is best '
+        
+        crad.style.color ='white'
+        
+        yesterDay.appendChild(crad)
+        
+    }
+    
+
+    
+})
